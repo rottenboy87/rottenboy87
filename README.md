@@ -1,4 +1,4 @@
-(![Alt text]((https://i.pinimg.com/736x/51/10/bf/5110bf7cedc4fcd56a1271625e576a97.jpg))
+(![https://i.pinimg.com/736x/51/10/bf/5110bf7cedc4fcd56a1271625e576a97.jpg])
 
 ════════════════════════════════════
 ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　
